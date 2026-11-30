@@ -566,8 +566,12 @@ and search for JSON RPC below.
 
 TOML
 ----
-* [parcom/toml](https://github.com/fosskers/parcom) - An extension to `parcom` for simple, no-dependency TOML parsing.
 * [clop](https://github.com/sheepduke/clop) - A 1.0-compliant TOML parser.
+* [tomlet](https://github.com/fukamachi/tomlet/) - A TOML v1.0.0 parser for Common Lisp.
+  * compared to clop: less dependencies (only cl-ppcre where clop depends on esrap, alexandria, parse-number, local-time, str, and cl-ppcre transitively); clop doesn't parse unicode codepoints beyond U+FFFF (as of 2026-11-30).
+* [parcom/toml](https://github.com/fosskers/parcom) - An extension to `parcom` for simple, no-dependency TOML parsing.
+
+[Comparison of TOML parsers](https://github.com/fukamachi/tomlet/blob/main/TOML-LIBRARY-COMPARISON.md)
 
 XML
 ---
