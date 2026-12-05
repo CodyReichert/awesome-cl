@@ -1665,6 +1665,7 @@ Web development utilities
   - password reset mechanism with one-time tokens (suitable for mailing to users for confirmation),
   - user creation optionally with confirmation tokens (suitable for mailing to users),
 * [mito-email-auth](https://github.com/40ants/mito-email-auth) - Helper to authenticate a website's users by sending them unique code by email.
+* [anansi](https://github.com/Jach/anansi/) - Rate-limited function calls with special support for mitigating potential denial of service on web login forms. Unlicence.
 
 * [cl-cas](https://github.com/fferrere/cl-cas) - A library to help [CAS authenticaton](https://en.wikipedia.org/wiki/Central_Authentication_Service) to Common Lisp web applications. Not in Quicklisp.
   * [cas-middleware](https://github.com/fferrere/cas-middleware) - CAS authenticaton middleware for Caveman.
