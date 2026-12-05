@@ -2015,6 +2015,8 @@ Readline, ncurses and other graphical TUI helpers
   * mouse support, 60fps rendering, deploy anywhere via SSH or TTYD.
 * [uncursed](https://github.com/Plisp/uncursed) - cross-platform library for writing terminal interfaces with minimal dependencies. BSD_3Clause.
   * a higher-level buffered drawing abstraction and low-level utilities are provided.
+* [charmed](https://github.com/parenworks/charmed) - Pure-Lisp ANSI terminal control library - no ncurses dependency. MIT.
+  * colors, widgets (panel, scrollable list), boxes and rectangles, inputs and keys. Used for the [CLatter](https://github.com/glenneth1/CLatter) IRC client, the [gilt](https://github.com/glenneth1/gilt) Git TUI, and more.
 
 Shells, shells interfaces
 -------------------------
