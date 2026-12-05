@@ -597,6 +597,10 @@ To read Excel files:
   * full writing support.
   * robust format detection.
 
+To read Docx files:
+
+* [cl-docx](https://github.com/kagetora66/cl-docx/) - Simple Reader and Writer for docx files written in Common Lisp. Gpl3.0, 2026.
+
 YAML
 ----
 
