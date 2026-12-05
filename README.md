@@ -1588,6 +1588,7 @@ Deployment
 ----------
 
 * 👍 [deploy](https://shinmera.github.io/deploy) - A toolkit for binary deployment of Lisp applications, with extra support for foreign shared libraries. [zlib][33].
+  * its companion [deploy-command-line](https://shinmera.com/docs/deploy-command-line/)a simple command line arguments handling system to quickly extend your program shipped with Deploy and provide a set of extra commands that users might find useful.
 * [common-lisp-heroku-example](https://github.com/fstamour/common-lisp-heroku-example) -  Example of Common Lisp server on Heroku using Docker.
 * [cube](https://github.com/xh4/cube) - Kubernetes client library for Common LISP generated from the Swagger specification. [MIT][200].
 * [s2i-lisp](https://github.com/container-lisp/s2i-lisp) - Source-to-Image builder image based on CentOS or alternatively RHEL7 for building Common LISP images for OpenShift (and also Docker). It features an up-to-date SBCL with Quicklisp installation, SLIME or SLY integration and allows customization via environment variables. [Apache2][89]
