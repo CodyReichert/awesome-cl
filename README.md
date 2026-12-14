@@ -939,7 +939,7 @@ AI-developed, new and experimental as of Oct, 2026:
 
 # Implementations
 
-## Open-source and active
+## Open-source
 
 * ⭐ [SBCL](http://www.sbcl.org/index.html) - Steel Bank Common Lisp. A fork of CMUCL; compiles to efficient machine code. [Standard compliance][13]. Public domain, with some parts under [Expat][14] and [3-clause BSD][15].
   * see also: [sbcl-librarian](https://github.com/quil-lang/sbcl-librarian) -  Dynamic library delivery tools for SBCL. Create shared libraries that can be called from C or Python. MIT. [Blog post](https://mstmetent.blogspot.com/2022/04/using-lisp-libraries-from-other.html). [Tutorial](https://lispcookbook.github.io/cl-cookbook/dynamic-libraries.html).
@@ -972,6 +972,13 @@ AI-developed, new and experimental as of Oct, 2026:
 
 ## Work in progress
 
+- NEW as December, 2026: [Miser](https://github.com/coalton-lang/miser) - An economical implementation of ANSI Common Lisp. MIT.
+  - stripped, small binaries: 1.5MB for "hello world".
+  - static binaries (musl)
+  - low memory usage
+  - [Announce](https://www.stylewarning.com/posts/miser/)
+    - Miser 0.1 comes with no FFI, sockets, timers nor environment access.
+  - *Built with LLMs*.
 - [LCL - Lua Common Lisp](https://codeberg.org/gsou/LCL) -  Lua Common Lisp is an implementation of Common Lisp targeting the Lua language. The goal of this project is to provide an implementation of Common Lisp that can be used wherever an unmodified Lua VM is running.
 - (LLM) [Evergreen](https://github.com/atgreen/evergreen): Evergreen is Common Lisp with a HotSpot-inspired native runtime, built from scratch in Rust. It starts executing in bytecode, compiles hot code to native instructions, and specializes dynamically typed programs as they run.
   - new as of Oct, 2026
