@@ -977,7 +977,6 @@ AI-developed, new and experimental as of Oct, 2026:
   - static binaries (musl)
   - low memory usage
   - [Announce](https://www.stylewarning.com/posts/miser/)
-    - Miser 0.1 comes with no FFI, sockets, timers nor environment access.
   - *Built with LLMs*.
 - [LCL - Lua Common Lisp](https://codeberg.org/gsou/LCL) -  Lua Common Lisp is an implementation of Common Lisp targeting the Lua language. The goal of this project is to provide an implementation of Common Lisp that can be used wherever an unmodified Lua VM is running.
 - (LLM) [Evergreen](https://github.com/atgreen/evergreen): Evergreen is Common Lisp with a HotSpot-inspired native runtime, built from scratch in Rust. It starts executing in bytecode, compiles hot code to native instructions, and specializes dynamically typed programs as they run.
