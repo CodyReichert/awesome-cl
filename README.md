@@ -2201,6 +2201,17 @@ Tools:
 
 * [mine](https://coalton-lang.github.io/mine/) - an integrated development environment for Coalton and Common Lisp for Windows, macOS, and Linux.
 
+> `mine` is a complete, single-download application that comes with everything needed to experience the interactive and incremental development programming workflow, including hot-reloading and on-the-fly debugging, that Lisp programmers often refer to as the differentiating feature of the ecosystem.
+
+
+⚠️ Mine versions from v0.1.0, released December 17th of 2026, ship with
+the Miser implementation and not SBCL. As a result, it can't load some
+libraries any more, including widespread ones like Bordeaux Threads,
+until the upstream patches are merged (and, optionally, Quicklisp is
+updated). You can track progress
+[here](https://github.com/coalton-lang/miser/issues/29).
+
+
 ## Atom, Pulsar ##
 
 * [SLIMA](https://github.com/neil-lindquist/slima) allows you to
