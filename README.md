@@ -2596,6 +2596,7 @@ Linting, code formatting
 * [mallet](https://github.com/fukamachi/mallet) -  A sensible Common Lisp linter that catches real mistakes, not style. MIT.
 * [ocicl](https://github.com/ocicl/ocicl/)'s built-in linter and auto-fix feature.
 * [trivial-formatter](https://github.com/hyotang666/trivial-formatter) - code formatter for Common Lisp. [MIT][200].
+* [sift](https://github.com/jjba23/sift) - a dialect-aware formatter, rule-based linter and language server for Common Lisp (and Scheme, Racket and Emacs Lisp), with JSON and SARIF output. [MIT][200].
 
 and also:
 
