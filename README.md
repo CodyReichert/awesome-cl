@@ -1409,6 +1409,7 @@ might help:
 
 ## Interfaces to other package managers
 
+* [Common Lisp with Pixi](https://prefix.dev/blog/common-lisp-with-pixi) - simplifying Common Lisp packaging on prefix.dev using pixi and rattler-build. (2026)
 * [linux-packaging](https://gitlab.com/ralt/linux-packaging) - build .deb, .rpm or .pkg packages for your application with a single ASDF declaration. Uses fpm under the hood. [MIT][200].
 * [qldeb](https://github.com/ralt/qldeb) -  Quicklisp systems to debian packages, along with [deb-packager](https://github.com/ralt/deb-packager) (simply create a debian package by defining an s-expression). Both [MIT][200].
 * [ql-to-deb](https://github.com/dimitri/ql-to-deb) -  Update cl-* debian packages from Quicklisp releases. WTFPL.
