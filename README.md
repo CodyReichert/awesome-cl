@@ -2110,6 +2110,9 @@ Other scripting utilities
 
 * [clawk](https://github.com/sharplispers/clawk) - an AWK implementation embedded into Common Lisp, to search files for lines and perform specified actions on its fields. BSD-style.
 * [lqn](https://github.com/inconvergent/lqn) -  query language and terminal utility for querying and transforming Lisp, JSON and other text files. written in Common Lisp. [MIT][200].
+* [consutils (shellutils)](https://github.com/amno1/consutils) - A GNU coreutils port in Common Lisp that doesn't cons. (Well, mostly.) GPL3.0. *Built with LLMs*. *SBCL only*.
+  - "In general performance is OK, in some places even better than GNU coreutils, notably wc, cat and basenc if you have simd."
+  - `cat cut date env head stat tail tee wordcount whoami…`
 
 And also, stalled projects:
 
