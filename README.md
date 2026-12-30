@@ -993,10 +993,16 @@ AI-developed, new and experimental as of Oct, 2026:
 
 ## Targetting WASM
 
-WASM is the main or one of the available platform targets:
+WASM is the main or one of the platform targets for:
 
 - ECL
 - Miser
+- Evergreen Common Lisp
+  - a bare-bones REPL: https://atgreen.github.io/evergreen/repl/ (10MB)
+  - ICL in the browser: https://atgreen.github.io/evergreen/icl/ (30MB)
+    - "ICL normally needs a web server, a WebSocket, threads and a second Lisp reached through Slynk. A web page has none of those, so the port loads ICL's source unchanged on small stand-ins and evaluates in the same image. You get the editor, package browser, inspector, class graphs and notebooks, and with Lisp-Stat in the image you can drop a CSV file into a notebook and get a data frame with a table and a chart."
+    - "The profiler, coverage, ,sql, and a few more features don't work there."
+    - [Low Water First Person Shooter game](https://atgreen.github.io/low-water/) in the browser.
 - [Miricl](https://github.com/ak-coram/miricl) - a Common Lisp implementation for browsers, Node.js and Wasmtime, with an interactive interpreter, a self-hosted native Wasm compiler, and a whole-program optimizer. LGPL3.
   - "supports CLOS, conditions and restarts, cooperative green threads, JavaScript interop, ASDF and Quicklisp. You can use SLIME or SLY with a local or browser REPL, bundle libraries and save self-contained application images."
   - browser REPL: https://ak-coram.github.io/miricl/
