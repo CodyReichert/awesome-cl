@@ -2611,6 +2611,7 @@ Linting, code formatting
 * [ocicl](https://github.com/ocicl/ocicl/)'s built-in linter and auto-fix feature.
 * [sblint](https://github.com/fukamachi/sblint) - a linter for Common Lisp source code using SBCL, suited for Reviewdog ([slides](http://www.slideshare.net/fukamachi/sblint)). [BSD_2Clause][17].
 * [trivial-formatter](https://github.com/hyotang666/trivial-formatter) - code formatter for Common Lisp. [MIT][200].
+* [sift](https://github.com/jjba23/sift) - a dialect-aware formatter, rule-based linter and language server for Common Lisp (and Scheme, Racket and Emacs Lisp), with JSON and SARIF output. [MIT][200].
 
 and also:
 
