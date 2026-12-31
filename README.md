@@ -28,6 +28,8 @@ the [awesome-lisp-companies](https://github.com/azzamsa/awesome-lisp-companies/)
 but also [LispWorks' success stories](https://www.lispworks.com/success-stories/index.html)
 and [Allegro's success stories](https://franz.com/success/).
 
+To search, filter and sort the GitHub repositories in this list, see [Browse Awesome](https://browseawesome.com/lists/awesome-cl/).
+
 ---
 
 Add something new! See the [contributing](#contributing) section for adding something to the
